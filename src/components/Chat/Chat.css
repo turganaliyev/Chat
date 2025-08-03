@@ -1,0 +1,195 @@
+.chat__header {
+  display: flex;
+  justify-content: space-between;
+  background: url("../../assets/icons/Rightbar.png");
+  border-radius: 30px;
+  width: 400px;
+  height: 800px;
+  flex-direction: column;
+}
+
+.chat__nav {
+  width: 100%;
+  height: 112px;
+  background: #323232;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 10px 10px 0 0;
+  padding: 0 20px;
+}
+
+.user__name {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user__name p {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 78%;
+  color: #fff;
+}
+
+.user__name span {
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 129%;
+  color: #fff;
+}
+
+.chat__main {
+  padding: 10px;
+  overflow-y: scroll;
+  gap: 10px;
+}
+
+.main__text {
+  height: 632px;
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+  align-items: end;
+}
+
+.chat__main-text {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+.modal__img.chat-one.user-one {
+  margin-left: auto;
+}
+
+.modal__img.chat-two.user-two {
+  margin-right: auto;
+}
+
+.modal__img.chat-two.user-two span {
+  order: 1;
+}
+
+.chat__main-text.chat-one.user-two {
+  margin-right: auto;
+}
+
+
+.chat__main-text.chat-two.user-one {
+  margin-right: auto;
+}
+
+
+
+
+
+
+
+
+.chat__main-text.chat-one.user-two span {
+  order: 1;
+}
+
+.chat__main-text.chat-one.user-two p {
+  background: #c4bfff;
+  border-radius: 15px 15px 15px 0;
+}
+
+.chat__main-text.chat-two.user-one span {
+  order: 1;
+}
+
+.chat__main-text.chat-two.user-one p {
+  background: #c4bfff;
+  border-radius: 15px 15px 15px 0;
+}
+
+
+
+
+
+
+
+.modal__img {
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  gap: 5px;
+}
+
+.modal__img-1 {
+  background: #d0dcff;
+  padding: 2px 2px 6px 2px;
+  border-radius: 15px 15px 0 15px;
+}
+
+
+.modal__text {
+  margin-left: 5px;
+}
+
+.modal__img img {
+  border-radius: 13px;
+  width: 243px;
+  height: 168px;
+}
+
+.modal__img.chat-two.user-one {
+  margin-right: auto;
+}
+
+.modal__img.chat-two.user-two .modal__img-1 {
+  border-radius: 15px 15px 15px 0;
+  background: #c4bfff;
+}
+
+.modal__img.chat-two.user-one span {
+  order: 1;
+}
+
+
+
+
+
+
+
+
+.main__text span {
+  font-weight: 400;
+  font-size: 14px;
+  color: #323232;
+}
+
+.main__text p {
+  padding: 5px 10px;
+  font-weight: 400;
+  font-size: 16px;
+  color: #000;
+  background: #d0dcff;
+  border-radius: 15px 15px 0 15px;
+  word-break: break-all;
+}
+
+.chat__footer {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  border-radius: 0 0 10px 10px;
+  height: 56px;
+  background: #323232;
+  justify-content: space-between;
+}
+
+.chat__input {
+  width: 100%;
+  height: 100%;
+  font-weight: 400;
+  font-size: 14px;
+  color: #fff;
+}
+
+.chat__input::placeholder {
+  color: #fff;
+}
